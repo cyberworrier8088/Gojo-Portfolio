@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: 'Indie Flower', cursive;
+}
+
+.bg {
+    position: fixed;
+    inset: -50px;
+    background: url("assets/bg.png") center/cover no-repeat;
+    z-index: -1;
+
+    transition: transform 0.2s ease-out;
+}
+
+h1 {
+    color: rgb(62, 175, 58);
+    font-size: 4rem;
+}
+
+.container {
+    margin-top: 100px;
+    text-align: center;
+
+}
+
+.profile {
+    width: 256px;
+    border-radius: 50%;
+    border: 5px dashed gold;
+}
+
+p {
+    color: white;
+    font-weight: bold;
+    font-size: larger;
+    text-shadow: 5px 5px black;
+    margin: 20px 200px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    background: rgb(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+
+    box-sizing: border-box;
+    z-index: 1000;
+}
+
+
+.logo {
+    color: white;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+}
