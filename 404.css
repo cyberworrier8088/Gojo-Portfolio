@@ -1,0 +1,36 @@
+.error-page {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    font-family: 'Indie Flower', cursive;
+}
+
+.error-page h1 {
+    font-size: 8rem;
+    margin: 0;
+}
+
+.error-page h2 {
+    font-size: 2rem;
+}
+
+.home-btn {
+    margin-top: 20px;
+    padding: 12px 24px;
+
+    background: #38bdf8;
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 20px;
+}
+
+.error-page img {
+    width: 150px;
+}
