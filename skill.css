@@ -1,0 +1,28 @@
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+.skills-card {
+    padding: 20px;
+
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+
+    transition: 0.3s;
+}
+
+.skills-card:hover {
+    transform: scale(1.02);
+
+    box-shadow: 0 0 20px #38bdf8;
+}
+
+body {
+    background-color: rgb(33, 31, 31);
+}
